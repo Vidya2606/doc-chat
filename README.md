@@ -43,4 +43,4 @@ python ask.py "Summarize the key points"
 ## Stack
 - [ChromaDB](https://www.trychroma.com/) — local vector database
 - [Anthropic Claude](https://www.anthropic.com/) — answer generation
-- [pypdf](https://pypdf.readthedocs.io/) — PDF text extraction
+- [pypdf](https://pypdf.readthedocs.io/) — PDF text extraction# test
